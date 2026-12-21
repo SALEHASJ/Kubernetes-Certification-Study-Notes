@@ -9,7 +9,6 @@ A visual collection of handwritten notes, diagrams, and reference sheets organiz
 ## Section 2 — Docker_Vs_ContainerD
 ## Section 3 — ETCD
 ## Section 4 — Kube-APIserver
-## Section 4 — Kube-APIserver
 ## Section 5 — Kube-controller Manager 
 ## Section 6 — Kube-Schduler 
 ## Section 7 — Kubelet
