@@ -8,8 +8,13 @@ A visual collection of handwritten notes, diagrams, and reference sheets organiz
 
 ---
 
-## Section 1 — Topic Name
-![Note Title](1-Cluster_Architecture.jpeg)
-
-## Section 2 — Topic Name
-![Note Title](2-Docker-vs-ContainerD.jpeg)
+## Section 1 — Cluster_Architecture
+## Section 2 — Docker_Vs_ContainerD
+## Section 3 — ETCD
+## Section 4 — Kube-APIserver
+## Section 4 — Kube-APIserver
+## Section 5 — Kube-controller Manager 
+## Section 6 — Kube-Schduler 
+## Section 7 — Kubelet
+## Section 8 — Kubeproxy
+## Section 9 — Pods
